@@ -86,12 +86,12 @@
 ## 📊 Statistiques GitHub
 
 <div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=qveys&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qveys&layout=compact&langs_count=8&theme=radical"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=qveys&rank_icon=percentile&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=radical" alt="Statistiques GitHub"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=qveys&layout=compact&langs_count=8&theme=radical&count_private=true" alt="Langages les plus utilisés"/>
 </div>
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=qveys&theme=radical" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=qveys&theme=radical" alt="GitHub Streak" />
 </div>
 
 ---
