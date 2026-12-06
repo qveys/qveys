@@ -100,8 +100,8 @@
         </text>
 
         <path id="path9">
-            <animate id="d9" attributeName="d" begin="d8.end" dur="6000ms" fill="freeze"
-                     values="m0,20 h0 ; m0,20 h700 ; m0,20 h700 ; m0,20 h700"
+            <animate id="d9" attributeName="d" begin="d8.end" dur="6000ms" fill="remove"
+                     values="m0,20 h0 ; m0,20 h700 ; m0,20 h700 ; m0,20 h0"
                      keyTimes="0;0.66666666666667;0.83333333333333;1"/>
         </path>
         <text class="text-white">
