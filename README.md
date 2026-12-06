@@ -87,7 +87,7 @@
 
 <div align="center">
 <img height="180em" src="https://github-stats-extended.vercel.app/api?username=qveys&rank_icon=percentile&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=radical" alt="Statistiques GitHub"/>
-<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=qveys&layout=compact&langs_count=8&theme=radical" alt="Langages les plus utilisés"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=qveys&layout=compact&langs_count=8&theme=radical&count_private=true" alt="Langages les plus utilisés"/>
 </div>
 
 <div align="center">
