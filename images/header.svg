@@ -19,7 +19,7 @@
     <!-- Texte dynamique animé -->
     <g transform="translate(80, 180)">
         <path id="path0">
-            <animate id="d0" attributeName="d" begin="0s" dur="6000ms" fill="remove"
+            <animate id="d0" attributeName="d" begin="0s;d9.end" dur="6000ms" fill="remove"
                      values="m0,20 h0 ; m0,20 h700 ; m0,20 h700 ; m0,20 h0"
                      keyTimes="0;0.66666666666667;0.83333333333333;1"/>
         </path>
